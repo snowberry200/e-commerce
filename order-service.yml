@@ -12,6 +12,11 @@ spring:
     hibernate:
       ddl-auto: update
       database-platform: org.hibernate.dialect.PostgreSQLDialect
+  # config:
+  #   import:
+  #     customer-url: http://localhost:8222/api/v1/customer
+  #     product-url: http://localhost:88222/api/v1/product
+  #     payment-url: http://localhost:8222/api/v1/payment
 
 
 server:
